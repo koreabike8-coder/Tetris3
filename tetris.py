@@ -2,6 +2,9 @@ import sys
 import numpy as np
 import pygame
 
+# print("pygame version:", pygame.__version__) 
+# VS Code에서 Ctrl+F5 출력 : pygame version: 2.6.1,  pygame 2.6.1 (SDL 2.30.0, Python 3.14.0)  
+
 # Tetris settings
 CELL_SIZE = 30
 COLS = 10
@@ -295,7 +298,7 @@ def main():
     sfx = build_sfx()  # 각 사운드에 해당하는, Sound object 딕셔너리
     game = Tetris(sfx=sfx)
     gravity_timer = 0
-    base_gravity_interval = 500  # milliseconds per drop (normal)
+    base_gravity_interval = 200  # milliseconds per drop (normal)
 
     running = True
     paused = False

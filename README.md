@@ -1,4 +1,17 @@
-# Tetris (NumPy + Pygame)
+# Tetris3 (NumPy + Pygame)
+
+Tetris는 어느 정도 완성이 되었다.
+Tetri3는, Tetris를 좀 더 발전 시키거나, 이것 저것 해보기 위한 프로젝트이다. 
+
+
+현재의 tetris.py에서는, PC의 sound 채널이 2라는 가정하게 프로그래밍 되어 있다. 
+내 PC에서는 sound 채널이 2로 설정되어 있기 때문에, 정상적으로 소리가 나온다. 
+그러나 탬 PC에서는 6개 채널로 설정되어 있기 때문에, 이 프로그램을 실행하면 에러가 발생한다.
+
+그래서 탬 PC에서는, tetris.py 파일을 수정해서 해당 PC의 sound 채널수에 맞게 동작하도록 설정이 되어 있다. 
+따라서 추후에 tetris.py 파일을, 탬PC의 tetris.py에 맞게 수정해야 한다.
+
+
 
 간단한 테트리스 게임입니다.
 
